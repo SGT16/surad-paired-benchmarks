@@ -1,8 +1,12 @@
 # Experiment and reproduction guide
 
-The principal comparison uses five pre-specified scoring methods. All five see the same native image and mask within each dataset. The four single-pass CNN methods share the backbone, reference locations and native output geometry. The HiAD comparator uses its own feature banks and original fusion. The previously inspected VisA and MVTec AD 2 test cohorts support exploratory comparisons. The original MVTec AD 2019 was held out.
+The earlier VisA and MVTec AD 2 comparison used five pre-specified scoring methods. All five see the same native image and mask within each dataset. The four single-pass CNN methods share the backbone, reference locations and native output geometry. The HiAD comparator uses its own feature banks and original fusion. The previously inspected VisA and MVTec AD 2 test cohorts support exploratory comparisons. MVTec AD 2019 was reserved at that stage for the subsequent independent evaluation.
 
-## Experiment design
+## Independent MVTec AD 2019 evaluation
+
+The independent panel compared B0, RGB guidance alone, uniform neighbor weights, the registered healthy-distance weighting and original HiAD 768/512. The dense-L3 arm belongs to the earlier exploratory panel. The independent panel used all 15 categories, 3,629 healthy training images and 1,725 official test images, with 10,000 paired bootstrap draws and a separate 75-image latency panel. The candidate did not meet either primary F1max criterion. [Independent results and full numeric archive](MVTEC2019_RESULTS.md) · [Pre-access registration](MVTEC2019_REGISTRATION.md)
+
+## Exploratory experiment design
 
 | Stage | Cohort | Role in the analysis |
 |---|---|---|
