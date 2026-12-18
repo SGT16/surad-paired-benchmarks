@@ -1,0 +1,106 @@
+{
+ "study": "Independent frozen MVTec AD 2019 verification",
+ "dataset": "MVTec AD 2019",
+ "continuation": {
+  "parent_run": "runs/surad_hiad_visa_official_20261206"
+ },
+ "thread_scope": "original chat",
+ "workstations": 1,
+ "categories": [
+  "bottle",
+  "cable",
+  "capsule",
+  "carpet",
+  "grid",
+  "hazelnut",
+  "leather",
+  "metal_nut",
+  "pill",
+  "screw",
+  "tile",
+  "toothbrush",
+  "transistor",
+  "wood",
+  "zipper"
+ ],
+ "arms": [
+  "b0",
+  "rgb",
+  "uniform",
+  "normalcolor",
+  "hiad"
+ ],
+ "target_test_selection": false,
+ "new_model_variants": false,
+ "reference_release": "fe374f5cd0e6e19063823482ec57c7505cade705",
+ "data": {
+  "publisher": "https://www.mvtec.com/research-teaching/datasets/mvtec-ad",
+  "license": "CC BY-NC-SA 4.0",
+  "urls": [
+   "https://mvtec-datasets.com/datasets/mvtec_anomaly_detection/mvtec_anomaly_detection.tar.xz",
+   "https://huggingface.co/datasets/micguida1/mvtech_anomaly_detection/resolve/eb692b36147a3b3f12c561b879a062104c1f20b8/mvtec_anomaly_detection.tar.xz"
+  ],
+  "bytes": 5264982680,
+  "sha256": "cf4313b13603bec67abb49ca959488f7eedce2a9f7795ec54446c649ac98cd3d",
+  "digest_reference": "https://github.com/open-edge-platform/anomalib/blob/v2.1.0/src/anomalib/data/datamodules/image/mvtecad.py",
+  "totals": {
+   "train_good": 3629,
+   "test_good": 467,
+   "test_defective": 1258
+  },
+  "split": "Only train/good. Within category sort exact decoded RGB groups by SHA256(seed|category|group). First 5 groups reserved solely for timing. Of the remainder floor(n/5) each SCALE and FPR_CAL, remainder REF. Assign complete groups, order source files lexically within each role. Same identities for all five methods. Record lists and all 75 thresholds before opening any test PNG or mask.",
+  "seed": 20261207,
+  "duplicate_policy": "Group identical decoded RGB. No published physical capture ID in the distribution used. Flag cross split overlap rather than silently remove cases. All 15 categories. Fingerprint all official images, mask correspondence and file hashes. No test-dependent exclusions."
+ },
+ "models": {
+  "cnn_weight": "data/raw/weights/wide_resnet50_2-95faca4d.pth",
+  "weight_sha256": "95faca4d11227dddf8633dbb5ff6c8a9003c1aa5b8945c73834b8007b10950b8",
+  "cnn": "Frozen Wide ResNet-50-2 V1, long edge 768, original L2/L3, 384D, 4096 healthy bank sites from <=100000 candidates, reference seed 20260928, k=1; share bank and query geometry. Fixed source-reproduced SCALE normalization and original Gaussian smoothing.",
+  "rgb": "Original 50/50 geometric and RGB-guided upsampling. Only rgb guide: no neighbor redistribution.",
+  "color": "Both equal and distance-weighted exclude center, same valid at most eight neighbors, RGB guide, per-cell mass conservation, smoothing and native return. Only neighbor weights differ. Archived constants and code are frozen.",
+  "hiad": "Archived original HiAD at commit 54f7c2e49956cffa231d1ec6e19a373c68a6254f. Full 768/local 512, original ROI fusion, normal REF/SCALE/cal only, original seed 20260928, 1024D FP32 bank, 10% coreset, 128D projection, 10 starting points, k=5 GPU FAISS. Preserve native FP64 fused map.",
+  "training": "No learned parameters fit for any arm. One fixed ImageNet weight set and one fixed normal bank recipe. Image resampling is conditional on these, with no bank-seed CI.",
+  "operating": "Per-category and arm, >= threshold with at most 1% of all valid FPR_CAL native pixels called positive, ties kept intact; record realized FPR."
+ },
+ "primary": {
+  "metric": "category-macro exact pixel F1max; native precision; every observed threshold incl tied scores",
+  "differences": [
+   "normalcolor_minus_b0",
+   "normalcolor_minus_uniform"
+  ],
+  "success": "BOTH lower bounds of the paired two-sided percentile 95% intervals strictly greater than 0, separately tested as conjunction. Otherwise report which passed; no substitution by other metrics.",
+  "interpretation": [
+   "both: total and weighting supported",
+   "only b0: total supported",
+   "only uniform: incremental weighting supported",
+   "neither: neither claim confirmed"
+  ]
+ },
+ "supporting": {
+  "rgb": "normalcolor_minus_rgb fixed supporting contrast. If RGB guide performs better or has uncertain benefit, qualify practical preference even if conjunction passes.",
+  "hiad": "Separate legacy joint HiAD endpoint: normalcolor-minus-hiad F1max lower CI >0 AND mean latency difference upper CI <0. No equivalence claim; no ms exclusion.",
+  "metrics": [
+   "F1 at frozen healthy threshold",
+   "normalized AU-PRO from FPR 0 to 0.05 on frozen 65536-bin grid",
+   "paired regional pixel transitions under B0 FPR budget and normal thresholds. Native tolerance 5 pixels, small <=130 and large >575 pixels descriptive only."
+  ]
+ },
+ "resampling": {
+  "repetitions": 10000,
+  "seed": 20261207,
+  "strata": "category x healthy/anomalous, identical native RGB groups jointly; same image multiplicities for all arms. No file-prefix object-ID inference.",
+  "exact_f1": "each replicate reoptimizes native threshold within each category and arm",
+  "fixed_f1": "fixed thresholds from healthy calibration, same in each draw",
+  "macro": "equal category weight. Paired difference draw by draw. Two-sided 2.5 and 97.5 percentile, supporting and subgroup intervals nominal. No optional stopping."
+ },
+ "timing": {
+  "images_per_category": 5,
+  "repeats": 5,
+  "warmups_per_arm": 1,
+  "order": "rotating five-arm order; five cycles per image, every arm in every position; same decoded native images and hardware; CUDA synchronize both sides; batch 1",
+  "boundary": "decoded RGB uint8 in memory to fully materialized native CPU score; preprocessing, transfers, GPU CNN and search, map reconstruction included. File decoding, startup, model loading and metrics excluded. Streamed nonresident bank transfers stay inside the timer.",
+  "stats": "average repeats per image; report per-image mean/median/p95, all paired mean differences and category-stratified image bootstrap 2000, record bank bytes and PyTorch peaks incl allocator limitations. No ms budget."
+ },
+ "decision": "Conclude on all categories only; failures are technical and cannot trigger parameter changes. Complete original paired question irrespective of sign. No post-test retraining or subgroup model choice.",
+ "manuscript": "On completion notify originating chat for verification and update anonymous Turkish paper and category appendix in light of evidence, preserving previous exploratory status and joint goal."
+}

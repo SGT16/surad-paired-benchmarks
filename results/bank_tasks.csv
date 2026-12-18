@@ -1,0 +1,415 @@
+dataset,category,bank_group,task,origin,ref_images,selected_rows,dimension,bank_bytes,fit_seconds,identity
+VisA,candle,shared,b0,fresh_fit_timer,450,4096,384,6291456,64.8991832089996,exact
+VisA,candle,AlignedColor,aligned,fresh_fit_timer,450,4096,384,6291456,49.19585638799981,exact
+VisA,candle,DenseColor,dense,fresh_fit_timer,450,4096,384,6291456,48.30129052900065,exact
+VisA,candle,HiAD,task_000,archived_fit_timer,450,184320,1024,754974720,1315.0546087970001,original
+VisA,candle,HiAD,task_001,archived_fit_timer,450,184320,1024,754974720,1179.9075383,original
+VisA,candle,HiAD,task_002,archived_fit_timer,450,184320,1024,754974720,1192.8251902110005,original
+VisA,candle,HiAD,task_003,archived_fit_timer,450,184320,1024,754974720,1196.919707166,original
+VisA,candle,HiAD,task_004,archived_fit_timer,450,184320,1024,754974720,1180.945749505,original
+VisA,candle,HiAD,task_005,archived_fit_timer,450,184320,1024,754974720,1168.0494569660004,original
+VisA,candle,HiAD,task_006,archived_fit_timer,450,184320,1024,754974720,1186.3862302010002,original
+VisA,candle,HiAD,task_007,archived_fit_timer,450,184320,1024,754974720,1169.9758348410014,original
+VisA,candle,HiAD,task_008,archived_fit_timer,450,184320,1024,754974720,1171.0992764089988,original
+VisA,candle,HiAD,thumbnail,fresh_fit_timer,450,414720,1024,1698693120,2953.441419277,exact
+VisA,capsules,shared,b0,fresh_fit_timer,271,4096,384,6291456,39.2766928179999,exact
+VisA,capsules,AlignedColor,aligned,fresh_fit_timer,271,4096,384,6291456,23.898577068000122,exact
+VisA,capsules,DenseColor,dense,fresh_fit_timer,271,4096,384,6291456,23.1972647700004,exact
+VisA,capsules,HiAD,task_000,archived_fit_timer,271,111001,1024,454660096,562.3448021650001,original
+VisA,capsules,HiAD,task_001,archived_fit_timer,271,111001,1024,454660096,548.5428522820002,original
+VisA,capsules,HiAD,task_002,archived_fit_timer,271,111001,1024,454660096,555.2627706970015,original
+VisA,capsules,HiAD,task_003,archived_fit_timer,271,111001,1024,454660096,576.0945246329975,original
+VisA,capsules,HiAD,task_004,archived_fit_timer,271,111001,1024,454660096,562.2951228759994,original
+VisA,capsules,HiAD,task_005,archived_fit_timer,271,111001,1024,454660096,561.6865204759997,original
+VisA,capsules,HiAD,thumbnail,fresh_fit_timer,271,249753,1024,1022988288,1120.9462733929995,exact
+VisA,cashew,shared,b0,fresh_fit_timer,225,4096,384,6291456,34.29232039099952,exact
+VisA,cashew,AlignedColor,aligned,fresh_fit_timer,225,4096,384,6291456,26.308160848000625,exact
+VisA,cashew,DenseColor,dense,fresh_fit_timer,225,4096,384,6291456,24.973621615999946,exact
+VisA,cashew,HiAD,task_000,archived_fit_timer,225,92160,1024,377487360,434.1535287580009,original
+VisA,cashew,HiAD,task_001,archived_fit_timer,225,92160,1024,377487360,433.67919114100005,original
+VisA,cashew,HiAD,task_002,archived_fit_timer,225,92160,1024,377487360,425.89562164499876,original
+VisA,cashew,HiAD,task_003,archived_fit_timer,225,92160,1024,377487360,430.4302705700029,original
+VisA,cashew,HiAD,task_004,archived_fit_timer,225,92160,1024,377487360,447.1114240120005,original
+VisA,cashew,HiAD,task_005,archived_fit_timer,225,92160,1024,377487360,433.4188268629987,original
+VisA,cashew,HiAD,task_006,archived_fit_timer,225,92160,1024,377487360,433.04663087600056,original
+VisA,cashew,HiAD,task_007,archived_fit_timer,225,92160,1024,377487360,430.5266678270018,original
+VisA,cashew,HiAD,task_008,archived_fit_timer,225,92160,1024,377487360,442.53903258500213,original
+VisA,cashew,HiAD,thumbnail,fresh_fit_timer,225,207360,1024,849346560,796.2396114870007,exact
+VisA,chewinggum,shared,b0,fresh_fit_timer,227,4096,384,6291456,34.32007407099991,exact
+VisA,chewinggum,AlignedColor,aligned,fresh_fit_timer,227,4096,384,6291456,23.54566096400049,exact
+VisA,chewinggum,DenseColor,dense,fresh_fit_timer,227,4096,384,6291456,22.618934821999574,exact
+VisA,chewinggum,HiAD,task_000,archived_fit_timer,227,92979,1024,380841984,437.31704787499984,original
+VisA,chewinggum,HiAD,task_001,archived_fit_timer,227,92979,1024,380841984,432.53369994100285,original
+VisA,chewinggum,HiAD,task_002,archived_fit_timer,227,92979,1024,380841984,453.8626056659996,original
+VisA,chewinggum,HiAD,task_003,archived_fit_timer,227,92979,1024,380841984,430.6470506600017,original
+VisA,chewinggum,HiAD,task_004,archived_fit_timer,227,92979,1024,380841984,430.6660970619996,original
+VisA,chewinggum,HiAD,task_005,archived_fit_timer,227,92979,1024,380841984,440.29301871999996,original
+VisA,chewinggum,HiAD,task_006,archived_fit_timer,227,92979,1024,380841984,434.74305589399955,original
+VisA,chewinggum,HiAD,task_007,archived_fit_timer,227,92979,1024,380841984,434.9474534809997,original
+VisA,chewinggum,HiAD,task_008,archived_fit_timer,227,92979,1024,380841984,436.3961215030031,original
+VisA,chewinggum,HiAD,thumbnail,fresh_fit_timer,227,209203,1024,856895488,803.0093512459989,exact
+VisA,fryum,shared,b0,fresh_fit_timer,225,4096,384,6291456,33.34047710300001,exact
+VisA,fryum,AlignedColor,aligned,fresh_fit_timer,225,4096,384,6291456,19.670775096000398,exact
+VisA,fryum,DenseColor,dense,fresh_fit_timer,225,4096,384,6291456,19.395093078000173,exact
+VisA,fryum,HiAD,task_000,archived_fit_timer,225,92160,1024,377487360,441.3299775630003,original
+VisA,fryum,HiAD,task_001,archived_fit_timer,225,92160,1024,377487360,430.6517478300011,original
+VisA,fryum,HiAD,task_002,archived_fit_timer,225,92160,1024,377487360,434.2708298590005,original
+VisA,fryum,HiAD,task_003,archived_fit_timer,225,92160,1024,377487360,435.0058022179983,original
+VisA,fryum,HiAD,task_004,archived_fit_timer,225,92160,1024,377487360,450.12985090200164,original
+VisA,fryum,HiAD,task_005,archived_fit_timer,225,92160,1024,377487360,430.8121287610011,original
+VisA,fryum,HiAD,thumbnail,fresh_fit_timer,225,207360,1024,849346560,790.8429392049984,exact
+VisA,macaroni1,shared,b0,fresh_fit_timer,450,4096,384,6291456,62.90715362999981,exact
+VisA,macaroni1,AlignedColor,aligned,fresh_fit_timer,450,4096,384,6291456,37.825547789000666,exact
+VisA,macaroni1,DenseColor,dense,fresh_fit_timer,450,4096,384,6291456,37.113733051000054,exact
+VisA,macaroni1,HiAD,task_000,archived_fit_timer,450,184320,1024,754974720,1223.9537630300001,original
+VisA,macaroni1,HiAD,task_001,archived_fit_timer,450,184320,1024,754974720,1181.4274537469973,original
+VisA,macaroni1,HiAD,task_002,archived_fit_timer,450,184320,1024,754974720,1186.3875830439938,original
+VisA,macaroni1,HiAD,task_003,archived_fit_timer,450,184320,1024,754974720,1256.5165316489947,original
+VisA,macaroni1,HiAD,task_004,archived_fit_timer,450,184320,1024,754974720,1181.2119222119945,original
+VisA,macaroni1,HiAD,task_005,archived_fit_timer,450,184320,1024,754974720,1180.6370532309957,original
+VisA,macaroni1,HiAD,thumbnail,fresh_fit_timer,450,414720,1024,1698693120,2952.4326231580017,exact
+VisA,macaroni2,shared,b0,fresh_fit_timer,450,4096,384,6291456,65.76722346499992,exact
+VisA,macaroni2,AlignedColor,aligned,fresh_fit_timer,450,4096,384,6291456,38.3296416080002,exact
+VisA,macaroni2,DenseColor,dense,fresh_fit_timer,450,4096,384,6291456,37.08199061800042,exact
+VisA,macaroni2,HiAD,task_000,archived_fit_timer,450,184320,1024,754974720,1205.256727439999,original
+VisA,macaroni2,HiAD,task_001,archived_fit_timer,450,184320,1024,754974720,1185.2820677940035,original
+VisA,macaroni2,HiAD,task_002,archived_fit_timer,450,184320,1024,754974720,1200.5617770280005,original
+VisA,macaroni2,HiAD,task_003,archived_fit_timer,450,184320,1024,754974720,1180.595167200001,original
+VisA,macaroni2,HiAD,task_004,archived_fit_timer,450,184320,1024,754974720,1186.854103399004,original
+VisA,macaroni2,HiAD,task_005,archived_fit_timer,450,184320,1024,754974720,1171.4796332499973,original
+VisA,macaroni2,HiAD,thumbnail,fresh_fit_timer,450,414720,1024,1698693120,2952.830526771999,exact
+VisA,pcb1,shared,b0,fresh_fit_timer,452,4096,384,6291456,68.24804368199966,exact
+VisA,pcb1,AlignedColor,aligned,fresh_fit_timer,452,4096,384,6291456,45.65042071500011,exact
+VisA,pcb1,DenseColor,dense,fresh_fit_timer,452,4096,384,6291456,47.173853249000786,exact
+VisA,pcb1,HiAD,task_000,archived_fit_timer,452,185139,1024,758329344,1263.5659139380004,original
+VisA,pcb1,HiAD,task_001,archived_fit_timer,452,185139,1024,758329344,1210.9669512890032,original
+VisA,pcb1,HiAD,task_002,archived_fit_timer,452,185139,1024,758329344,1209.1090206770023,original
+VisA,pcb1,HiAD,task_003,archived_fit_timer,452,185139,1024,758329344,1190.0679248509987,original
+VisA,pcb1,HiAD,task_004,archived_fit_timer,452,185139,1024,758329344,1224.5667805310004,original
+VisA,pcb1,HiAD,task_005,archived_fit_timer,452,185139,1024,758329344,1180.7706511900033,original
+VisA,pcb1,HiAD,task_006,archived_fit_timer,452,185139,1024,758329344,1192.3140978819938,original
+VisA,pcb1,HiAD,task_007,archived_fit_timer,452,185139,1024,758329344,1179.840327443002,original
+VisA,pcb1,HiAD,task_008,archived_fit_timer,452,185139,1024,758329344,1171.6204732370024,original
+VisA,pcb1,HiAD,thumbnail,fresh_fit_timer,452,416563,1024,1706242048,2974.8635647480005,exact
+VisA,pcb2,shared,b0,fresh_fit_timer,451,4096,384,6291456,68.46291353200013,exact
+VisA,pcb2,AlignedColor,aligned,fresh_fit_timer,451,4096,384,6291456,46.90294805400026,exact
+VisA,pcb2,DenseColor,dense,fresh_fit_timer,451,4096,384,6291456,43.28677690999939,exact
+VisA,pcb2,HiAD,task_000,archived_fit_timer,451,184729,1024,756649984,1180.9414289999986,original
+VisA,pcb2,HiAD,task_001,archived_fit_timer,451,184729,1024,756649984,1168.867852647003,original
+VisA,pcb2,HiAD,task_002,archived_fit_timer,451,184729,1024,756649984,1183.7504085819965,original
+VisA,pcb2,HiAD,task_003,archived_fit_timer,451,184729,1024,756649984,1179.1201375020028,original
+VisA,pcb2,HiAD,task_004,archived_fit_timer,451,184729,1024,756649984,1173.940402180997,original
+VisA,pcb2,HiAD,task_005,archived_fit_timer,451,184729,1024,756649984,1189.6106782519928,original
+VisA,pcb2,HiAD,task_006,archived_fit_timer,451,184729,1024,756649984,1180.061302215996,original
+VisA,pcb2,HiAD,task_007,archived_fit_timer,451,184729,1024,756649984,1175.521008359996,original
+VisA,pcb2,HiAD,task_008,archived_fit_timer,451,184729,1024,756649984,1185.2993718770012,original
+VisA,pcb2,HiAD,thumbnail,fresh_fit_timer,451,415641,1024,1702465536,2964.754969769001,exact
+VisA,pcb3,shared,b0,fresh_fit_timer,453,4096,384,6291456,65.33555005400012,exact
+VisA,pcb3,AlignedColor,aligned,fresh_fit_timer,452,4096,384,6291456,37.57664394499989,exact
+VisA,pcb3,DenseColor,dense,fresh_fit_timer,452,4096,384,6291456,35.73544151600072,exact
+VisA,pcb3,HiAD,task_000,archived_fit_timer,453,185548,1024,760004608,1204.7521626639937,original
+VisA,pcb3,HiAD,task_001,archived_fit_timer,453,185548,1024,760004608,1197.560464476992,original
+VisA,pcb3,HiAD,task_002,archived_fit_timer,453,185548,1024,760004608,1184.7130974129977,original
+VisA,pcb3,HiAD,task_003,archived_fit_timer,453,185548,1024,760004608,1183.6678253320133,original
+VisA,pcb3,HiAD,task_004,archived_fit_timer,453,185548,1024,760004608,1181.5486507930036,original
+VisA,pcb3,HiAD,task_005,archived_fit_timer,453,185548,1024,760004608,1187.646980948004,original
+VisA,pcb3,HiAD,task_006,archived_fit_timer,453,185548,1024,760004608,1199.5701918749983,original
+VisA,pcb3,HiAD,task_007,archived_fit_timer,453,185548,1024,760004608,1187.3580863529933,original
+VisA,pcb3,HiAD,thumbnail,fresh_fit_timer,453,417484,1024,1710014464,2985.831519018997,exact
+VisA,pcb4,shared,b0,fresh_fit_timer,452,4096,384,6291456,64.87825064900062,exact
+VisA,pcb4,AlignedColor,aligned,fresh_fit_timer,450,4096,384,6291456,45.84211915099968,exact
+VisA,pcb4,DenseColor,dense,fresh_fit_timer,450,4096,384,6291456,43.96583934000046,exact
+VisA,pcb4,HiAD,task_000,archived_fit_timer,452,185139,1024,758329344,1193.031246248007,original
+VisA,pcb4,HiAD,task_001,archived_fit_timer,452,185139,1024,758329344,1193.8329857540084,original
+VisA,pcb4,HiAD,task_002,archived_fit_timer,452,185139,1024,758329344,1186.6495961230103,original
+VisA,pcb4,HiAD,task_003,archived_fit_timer,452,185139,1024,758329344,1192.0511204499926,original
+VisA,pcb4,HiAD,task_004,archived_fit_timer,452,185139,1024,758329344,1184.0456942299934,original
+VisA,pcb4,HiAD,task_005,archived_fit_timer,452,185139,1024,758329344,1194.001063263,original
+VisA,pcb4,HiAD,task_006,archived_fit_timer,452,185139,1024,758329344,1196.6652118659986,original
+VisA,pcb4,HiAD,task_007,archived_fit_timer,452,185139,1024,758329344,1200.4239068930037,original
+VisA,pcb4,HiAD,task_008,archived_fit_timer,452,185139,1024,758329344,1173.0293620840093,original
+VisA,pcb4,HiAD,thumbnail,fresh_fit_timer,452,416563,1024,1706242048,2975.3326579150016,exact
+VisA,pipe_fryum,shared,b0,fresh_fit_timer,225,4096,384,6291456,33.14054829300039,exact
+VisA,pipe_fryum,AlignedColor,aligned,fresh_fit_timer,225,4096,384,6291456,24.906088873000044,exact
+VisA,pipe_fryum,DenseColor,dense,fresh_fit_timer,225,4096,384,6291456,23.24348021500009,exact
+VisA,pipe_fryum,HiAD,task_000,archived_fit_timer,225,92160,1024,377487360,452.54696303499804,original
+VisA,pipe_fryum,HiAD,task_001,archived_fit_timer,225,92160,1024,377487360,443.7444801739912,original
+VisA,pipe_fryum,HiAD,task_002,archived_fit_timer,225,92160,1024,377487360,442.9326659740036,original
+VisA,pipe_fryum,HiAD,task_003,archived_fit_timer,225,92160,1024,377487360,438.2878703199967,original
+VisA,pipe_fryum,HiAD,task_004,archived_fit_timer,225,92160,1024,377487360,443.99381006500334,original
+VisA,pipe_fryum,HiAD,task_005,archived_fit_timer,225,92160,1024,377487360,446.71815589800826,original
+VisA,pipe_fryum,HiAD,task_006,archived_fit_timer,225,92160,1024,377487360,438.6064364569902,original
+VisA,pipe_fryum,HiAD,task_007,archived_fit_timer,225,92160,1024,377487360,436.3746771379956,original
+VisA,pipe_fryum,HiAD,task_008,archived_fit_timer,225,92160,1024,377487360,440.9596297090029,original
+VisA,pipe_fryum,HiAD,thumbnail,fresh_fit_timer,225,207360,1024,849346560,789.4138070789995,exact
+MVTec AD 2,can,shared,b0,fresh_fit_timer,330,4096,384,6291456,97.11257247200047,exact
+MVTec AD 2,can,AlignedColor,aligned,fresh_fit_timer,329,4096,384,6291456,65.10887665399969,exact
+MVTec AD 2,can,DenseColor,dense,fresh_fit_timer,329,4096,384,6291456,66.16440124499968,exact
+MVTec AD 2,can,HiAD,task_000,archived_fit_timer,330,135168,1024,553648128,825.4947845450079,original
+MVTec AD 2,can,HiAD,task_001,archived_fit_timer,330,135168,1024,553648128,798.6922709210048,original
+MVTec AD 2,can,HiAD,task_002,archived_fit_timer,330,135168,1024,553648128,799.2106201759889,original
+MVTec AD 2,can,HiAD,task_003,archived_fit_timer,330,135168,1024,553648128,791.5875568740012,original
+MVTec AD 2,can,HiAD,task_004,archived_fit_timer,330,135168,1024,553648128,794.6450775520061,original
+MVTec AD 2,can,HiAD,task_005,archived_fit_timer,330,135168,1024,553648128,800.8501096620021,original
+MVTec AD 2,can,HiAD,task_006,archived_fit_timer,330,135168,1024,553648128,813.7952451870078,original
+MVTec AD 2,can,HiAD,task_007,archived_fit_timer,330,135168,1024,553648128,793.0401204170048,original
+MVTec AD 2,can,HiAD,task_008,archived_fit_timer,330,135168,1024,553648128,793.8854997300077,original
+MVTec AD 2,can,HiAD,task_009,archived_fit_timer,330,135168,1024,553648128,841.1750777159905,original
+MVTec AD 2,can,HiAD,thumbnail,archived_fit_timer,330,304128,1024,1245708288,2075.367814312,original
+MVTec AD 2,fabric,shared,b0,fresh_fit_timer,310,4096,384,6291456,184.55496236599993,exact
+MVTec AD 2,fabric,AlignedColor,aligned,fresh_fit_timer,310,4096,384,6291456,139.78920360600023,exact
+MVTec AD 2,fabric,DenseColor,dense,fresh_fit_timer,310,4096,384,6291456,138.09378116900007,exact
+MVTec AD 2,fabric,HiAD,task_000,archived_fit_timer,310,126976,1024,520093696,836.9476142169879,original
+MVTec AD 2,fabric,HiAD,task_001,archived_fit_timer,310,126976,1024,520093696,873.9618019120098,original
+MVTec AD 2,fabric,HiAD,task_002,archived_fit_timer,310,126976,1024,520093696,862.3913386070053,original
+MVTec AD 2,fabric,HiAD,task_003,archived_fit_timer,310,126976,1024,520093696,842.9762089129945,original
+MVTec AD 2,fabric,HiAD,task_004,archived_fit_timer,310,126976,1024,520093696,810.3458920970006,original
+MVTec AD 2,fabric,HiAD,task_005,archived_fit_timer,310,126976,1024,520093696,817.0941206739953,original
+MVTec AD 2,fabric,HiAD,task_006,fresh_fit_timer,310,126976,1024,520093696,470.59816136100017,exact
+MVTec AD 2,fabric,HiAD,task_007,archived_fit_timer,310,126976,1024,520093696,877.1280712829903,original
+MVTec AD 2,fabric,HiAD,task_008,archived_fit_timer,310,126976,1024,520093696,811.0969219120016,original
+MVTec AD 2,fabric,HiAD,task_009,archived_fit_timer,310,126976,1024,520093696,823.6290604769893,original
+MVTec AD 2,fabric,HiAD,task_010,archived_fit_timer,310,126976,1024,520093696,806.7098136929999,original
+MVTec AD 2,fabric,HiAD,task_011,archived_fit_timer,310,126976,1024,520093696,829.1387261810014,original
+MVTec AD 2,fabric,HiAD,task_012,archived_fit_timer,310,126976,1024,520093696,882.5965823110018,original
+MVTec AD 2,fabric,HiAD,task_013,archived_fit_timer,310,126976,1024,520093696,811.8581396899972,original
+MVTec AD 2,fabric,HiAD,task_014,archived_fit_timer,310,126976,1024,520093696,815.2505110479979,original
+MVTec AD 2,fabric,HiAD,task_015,archived_fit_timer,310,126976,1024,520093696,824.0925067390053,original
+MVTec AD 2,fabric,HiAD,task_016,archived_fit_timer,310,126976,1024,520093696,817.3917768719984,original
+MVTec AD 2,fabric,HiAD,task_017,archived_fit_timer,310,126976,1024,520093696,861.7411260049994,original
+MVTec AD 2,fabric,HiAD,task_018,archived_fit_timer,310,126976,1024,520093696,1000.3351846160076,original
+MVTec AD 2,fabric,HiAD,task_019,archived_fit_timer,310,126976,1024,520093696,829.68070657301,original
+MVTec AD 2,fabric,HiAD,thumbnail,archived_fit_timer,310,285696,1024,1170210816,1857.9924121960003,original
+MVTec AD 2,fruit_jelly,shared,b0,fresh_fit_timer,210,4096,384,6291456,61.58960872500029,exact
+MVTec AD 2,fruit_jelly,AlignedColor,aligned,fresh_fit_timer,210,4096,384,6291456,36.643062170999656,exact
+MVTec AD 2,fruit_jelly,DenseColor,dense,fresh_fit_timer,210,4096,384,6291456,36.87670295099997,exact
+MVTec AD 2,fruit_jelly,HiAD,task_000,archived_fit_timer,210,86016,1024,352321536,453.8533160590014,original
+MVTec AD 2,fruit_jelly,HiAD,task_001,archived_fit_timer,210,86016,1024,352321536,437.94520935599576,original
+MVTec AD 2,fruit_jelly,HiAD,task_002,archived_fit_timer,210,86016,1024,352321536,437.247845971011,original
+MVTec AD 2,fruit_jelly,HiAD,task_003,archived_fit_timer,210,86016,1024,352321536,442.0946823099948,original
+MVTec AD 2,fruit_jelly,HiAD,task_004,archived_fit_timer,210,86016,1024,352321536,433.34781278100854,original
+MVTec AD 2,fruit_jelly,HiAD,task_005,archived_fit_timer,210,86016,1024,352321536,442.9247890120023,original
+MVTec AD 2,fruit_jelly,HiAD,task_006,archived_fit_timer,210,86016,1024,352321536,415.4218349339935,original
+MVTec AD 2,fruit_jelly,HiAD,task_007,archived_fit_timer,210,86016,1024,352321536,442.8888386979961,original
+MVTec AD 2,fruit_jelly,HiAD,task_008,archived_fit_timer,210,86016,1024,352321536,436.4359324639954,original
+MVTec AD 2,fruit_jelly,HiAD,task_009,archived_fit_timer,210,86016,1024,352321536,436.9123179149901,original
+MVTec AD 2,fruit_jelly,HiAD,task_010,archived_fit_timer,210,86016,1024,352321536,439.7787896450027,original
+MVTec AD 2,fruit_jelly,HiAD,task_011,archived_fit_timer,210,86016,1024,352321536,462.35997743799817,original
+MVTec AD 2,fruit_jelly,HiAD,task_012,archived_fit_timer,210,86016,1024,352321536,443.64905191701837,original
+MVTec AD 2,fruit_jelly,HiAD,task_013,archived_fit_timer,210,86016,1024,352321536,432.1898641839798,original
+MVTec AD 2,fruit_jelly,HiAD,task_014,archived_fit_timer,210,86016,1024,352321536,433.6280269710114,original
+MVTec AD 2,fruit_jelly,HiAD,thumbnail,archived_fit_timer,210,193536,1024,792723456,932.0133888979999,original
+MVTec AD 2,rice,shared,b0,fresh_fit_timer,250,4096,384,6291456,147.1949535369995,exact
+MVTec AD 2,rice,AlignedColor,aligned,fresh_fit_timer,250,4096,384,6291456,105.12533864999932,exact
+MVTec AD 2,rice,DenseColor,dense,fresh_fit_timer,250,4096,384,6291456,105.6860357810001,exact
+MVTec AD 2,rice,HiAD,task_000,archived_fit_timer,250,102400,1024,419430400,613.9645389619982,original
+MVTec AD 2,rice,HiAD,task_001,archived_fit_timer,250,102400,1024,419430400,601.9434811020037,original
+MVTec AD 2,rice,HiAD,task_002,archived_fit_timer,250,102400,1024,419430400,630.8509030769928,original
+MVTec AD 2,rice,HiAD,task_003,archived_fit_timer,250,102400,1024,419430400,608.6251228719775,original
+MVTec AD 2,rice,HiAD,task_004,archived_fit_timer,250,102400,1024,419430400,753.738578132994,original
+MVTec AD 2,rice,HiAD,task_005,archived_fit_timer,250,102400,1024,419430400,605.668649247993,original
+MVTec AD 2,rice,HiAD,task_006,archived_fit_timer,250,102400,1024,419430400,589.1958267809823,original
+MVTec AD 2,rice,HiAD,task_007,archived_fit_timer,250,102400,1024,419430400,623.2070347820118,original
+MVTec AD 2,rice,HiAD,task_008,archived_fit_timer,250,102400,1024,419430400,572.5950885170023,original
+MVTec AD 2,rice,HiAD,task_009,archived_fit_timer,250,102400,1024,419430400,594.2365325740247,original
+MVTec AD 2,rice,HiAD,task_010,archived_fit_timer,250,102400,1024,419430400,592.4949068790011,original
+MVTec AD 2,rice,HiAD,task_011,archived_fit_timer,250,102400,1024,419430400,605.039292728994,original
+MVTec AD 2,rice,HiAD,task_012,archived_fit_timer,250,102400,1024,419430400,601.8080394110002,original
+MVTec AD 2,rice,HiAD,task_013,archived_fit_timer,250,102400,1024,419430400,608.0384501480148,original
+MVTec AD 2,rice,HiAD,task_014,archived_fit_timer,250,102400,1024,419430400,583.4469046519953,original
+MVTec AD 2,rice,HiAD,task_015,archived_fit_timer,250,102400,1024,419430400,619.9431000070181,original
+MVTec AD 2,rice,HiAD,task_016,archived_fit_timer,250,102400,1024,419430400,604.424183629977,original
+MVTec AD 2,rice,HiAD,task_017,archived_fit_timer,250,102400,1024,419430400,607.0777499729884,original
+MVTec AD 2,rice,HiAD,task_018,archived_fit_timer,250,102400,1024,419430400,602.90306409201,original
+MVTec AD 2,rice,HiAD,task_019,archived_fit_timer,250,102400,1024,419430400,608.2099408360082,original
+MVTec AD 2,rice,HiAD,thumbnail,archived_fit_timer,250,230400,1024,943718400,1315.1367927669999,original
+MVTec AD 2,sheet_metal,shared,b0,fresh_fit_timer,110,4096,384,6291456,34.041108388000794,exact
+MVTec AD 2,sheet_metal,AlignedColor,aligned,fresh_fit_timer,110,4096,384,6291456,23.669817943999078,exact
+MVTec AD 2,sheet_metal,DenseColor,dense,fresh_fit_timer,110,4096,384,6291456,23.305424782000046,exact
+MVTec AD 2,sheet_metal,HiAD,task_000,archived_fit_timer,110,45056,1024,184549376,209.92532943800325,original
+MVTec AD 2,sheet_metal,HiAD,task_001,archived_fit_timer,110,45056,1024,184549376,202.22536198201124,original
+MVTec AD 2,sheet_metal,HiAD,task_002,archived_fit_timer,110,45056,1024,184549376,204.286118523014,original
+MVTec AD 2,sheet_metal,HiAD,task_003,archived_fit_timer,110,45056,1024,184549376,199.72892964200582,original
+MVTec AD 2,sheet_metal,HiAD,task_004,archived_fit_timer,110,45056,1024,184549376,197.89458191100857,original
+MVTec AD 2,sheet_metal,HiAD,task_005,archived_fit_timer,110,45056,1024,184549376,186.77259674001834,original
+MVTec AD 2,sheet_metal,HiAD,task_006,archived_fit_timer,110,45056,1024,184549376,216.65382900999975,original
+MVTec AD 2,sheet_metal,HiAD,task_007,archived_fit_timer,110,45056,1024,184549376,200.01609019300668,original
+MVTec AD 2,sheet_metal,HiAD,task_008,archived_fit_timer,110,45056,1024,184549376,185.66196612198837,original
+MVTec AD 2,sheet_metal,HiAD,task_009,archived_fit_timer,110,45056,1024,184549376,180.3708722460142,original
+MVTec AD 2,sheet_metal,HiAD,task_010,archived_fit_timer,110,45056,1024,184549376,199.6748842530069,original
+MVTec AD 2,sheet_metal,HiAD,task_011,archived_fit_timer,110,45056,1024,184549376,203.6631833749998,original
+MVTec AD 2,sheet_metal,HiAD,task_012,archived_fit_timer,110,45056,1024,184549376,195.79878552199807,original
+MVTec AD 2,sheet_metal,HiAD,task_013,archived_fit_timer,110,45056,1024,184549376,198.6773673990101,original
+MVTec AD 2,sheet_metal,HiAD,task_014,archived_fit_timer,110,45056,1024,184549376,203.23634916401352,original
+MVTec AD 2,sheet_metal,HiAD,task_015,archived_fit_timer,110,45056,1024,184549376,197.91555700200843,original
+MVTec AD 2,sheet_metal,HiAD,task_016,archived_fit_timer,110,45056,1024,184549376,178.74739482998848,original
+MVTec AD 2,sheet_metal,HiAD,task_017,archived_fit_timer,110,45056,1024,184549376,202.24748411000473,original
+MVTec AD 2,sheet_metal,HiAD,task_018,archived_fit_timer,110,45056,1024,184549376,202.47277116400073,original
+MVTec AD 2,sheet_metal,HiAD,task_019,archived_fit_timer,110,45056,1024,184549376,191.6312023170176,original
+MVTec AD 2,sheet_metal,HiAD,task_020,archived_fit_timer,110,45056,1024,184549376,193.60474966501351,original
+MVTec AD 2,sheet_metal,HiAD,task_021,archived_fit_timer,110,45056,1024,184549376,197.75611834498704,original
+MVTec AD 2,sheet_metal,HiAD,task_022,archived_fit_timer,110,45056,1024,184549376,202.4913668219815,original
+MVTec AD 2,sheet_metal,HiAD,task_023,archived_fit_timer,110,45056,1024,184549376,199.26072598301107,original
+MVTec AD 2,sheet_metal,HiAD,task_024,archived_fit_timer,110,45056,1024,184549376,195.27052542299498,original
+MVTec AD 2,sheet_metal,HiAD,task_025,archived_fit_timer,110,45056,1024,184549376,196.87740075102192,original
+MVTec AD 2,sheet_metal,HiAD,task_026,archived_fit_timer,110,45056,1024,184549376,199.30996722899727,original
+MVTec AD 2,sheet_metal,HiAD,thumbnail,archived_fit_timer,110,101376,1024,415236096,358.84545173100014,original
+MVTec AD 2,vial,shared,b0,fresh_fit_timer,233,4096,384,6291456,51.35433909599851,exact
+MVTec AD 2,vial,AlignedColor,aligned,fresh_fit_timer,233,4096,384,6291456,31.487869796999803,exact
+MVTec AD 2,vial,DenseColor,dense,fresh_fit_timer,233,4096,384,6291456,29.64946997899824,exact
+MVTec AD 2,vial,HiAD,task_000,archived_fit_timer,233,95436,1024,390905856,514.9087286090071,original
+MVTec AD 2,vial,HiAD,task_001,archived_fit_timer,233,95436,1024,390905856,490.7431725380011,original
+MVTec AD 2,vial,HiAD,task_002,archived_fit_timer,233,95436,1024,390905856,499.1908954329847,original
+MVTec AD 2,vial,HiAD,task_003,archived_fit_timer,233,95436,1024,390905856,506.6236203290173,original
+MVTec AD 2,vial,HiAD,task_004,archived_fit_timer,233,95436,1024,390905856,468.84611649799626,original
+MVTec AD 2,vial,HiAD,task_005,archived_fit_timer,233,95436,1024,390905856,475.96681718798936,original
+MVTec AD 2,vial,HiAD,task_006,archived_fit_timer,233,95436,1024,390905856,478.8871559530089,original
+MVTec AD 2,vial,HiAD,task_007,archived_fit_timer,233,95436,1024,390905856,476.744490476005,original
+MVTec AD 2,vial,HiAD,task_008,archived_fit_timer,233,95436,1024,390905856,470.8445650829817,original
+MVTec AD 2,vial,HiAD,task_009,archived_fit_timer,233,95436,1024,390905856,460.97600453998893,original
+MVTec AD 2,vial,HiAD,task_010,archived_fit_timer,233,95436,1024,390905856,479.18292379099876,original
+MVTec AD 2,vial,HiAD,task_011,archived_fit_timer,233,95436,1024,390905856,476.2874256159994,original
+MVTec AD 2,vial,HiAD,thumbnail,archived_fit_timer,233,214732,1024,879542272,1119.5563848269994,original
+MVTec AD 2,wallplugs,shared,b0,fresh_fit_timer,234,4096,384,6291456,75.7336686689996,exact
+MVTec AD 2,wallplugs,AlignedColor,aligned,fresh_fit_timer,234,4096,384,6291456,51.70966047600086,exact
+MVTec AD 2,wallplugs,DenseColor,dense,fresh_fit_timer,234,4096,384,6291456,51.388192094998885,exact
+MVTec AD 2,wallplugs,HiAD,task_000,archived_fit_timer,234,95846,1024,392585216,531.4903575940116,original
+MVTec AD 2,wallplugs,HiAD,task_001,archived_fit_timer,234,95846,1024,392585216,507.110853450984,original
+MVTec AD 2,wallplugs,HiAD,task_002,archived_fit_timer,234,95846,1024,392585216,485.6115258699865,original
+MVTec AD 2,wallplugs,HiAD,task_003,archived_fit_timer,234,95846,1024,392585216,478.27060538102523,original
+MVTec AD 2,wallplugs,HiAD,task_004,archived_fit_timer,234,95846,1024,392585216,476.3106068049965,original
+MVTec AD 2,wallplugs,HiAD,task_005,archived_fit_timer,234,95846,1024,392585216,484.0032200840069,original
+MVTec AD 2,wallplugs,HiAD,task_006,archived_fit_timer,234,95846,1024,392585216,487.460008242022,original
+MVTec AD 2,wallplugs,HiAD,task_007,archived_fit_timer,234,95846,1024,392585216,486.88846187500167,original
+MVTec AD 2,wallplugs,HiAD,task_008,archived_fit_timer,234,95846,1024,392585216,510.19118238799274,original
+MVTec AD 2,wallplugs,HiAD,task_009,archived_fit_timer,234,95846,1024,392585216,505.33235066602356,original
+MVTec AD 2,wallplugs,HiAD,task_010,archived_fit_timer,234,95846,1024,392585216,503.56147220899584,original
+MVTec AD 2,wallplugs,HiAD,task_011,archived_fit_timer,234,95846,1024,392585216,507.6296201540099,original
+MVTec AD 2,wallplugs,HiAD,task_012,archived_fit_timer,234,95846,1024,392585216,511.21739703201456,original
+MVTec AD 2,wallplugs,HiAD,task_013,archived_fit_timer,234,95846,1024,392585216,513.3014861799893,original
+MVTec AD 2,wallplugs,HiAD,task_014,archived_fit_timer,234,95846,1024,392585216,509.4085226219904,original
+MVTec AD 2,wallplugs,HiAD,task_015,archived_fit_timer,234,95846,1024,392585216,543.6532069509849,original
+MVTec AD 2,wallplugs,HiAD,task_016,archived_fit_timer,234,95846,1024,392585216,519.5944640369853,original
+MVTec AD 2,wallplugs,HiAD,task_017,archived_fit_timer,234,95846,1024,392585216,531.3851814579975,original
+MVTec AD 2,wallplugs,HiAD,task_018,archived_fit_timer,234,95846,1024,392585216,515.6050627450168,original
+MVTec AD 2,wallplugs,HiAD,task_019,archived_fit_timer,234,95846,1024,392585216,508.7026896199968,original
+MVTec AD 2,wallplugs,HiAD,thumbnail,archived_fit_timer,234,215654,1024,883318784,1126.5767574660003,original
+MVTec AD 2,walnuts,shared,b0,fresh_fit_timer,346,4096,384,6291456,168.58934846299962,exact
+MVTec AD 2,walnuts,AlignedColor,aligned,fresh_fit_timer,340,4096,384,6291456,137.33083095300026,exact
+MVTec AD 2,walnuts,DenseColor,dense,fresh_fit_timer,340,4096,384,6291456,136.93907432599917,exact
+MVTec AD 2,walnuts,HiAD,task_000,archived_fit_timer,346,141721,1024,580489216,1078.005086810008,original
+MVTec AD 2,walnuts,HiAD,task_001,archived_fit_timer,346,141721,1024,580489216,956.245835965994,original
+MVTec AD 2,walnuts,HiAD,task_002,archived_fit_timer,346,141721,1024,580489216,959.8866089899966,original
+MVTec AD 2,walnuts,HiAD,task_003,archived_fit_timer,346,141721,1024,580489216,958.7708877960104,original
+MVTec AD 2,walnuts,HiAD,task_004,archived_fit_timer,346,141721,1024,580489216,994.1497269429965,original
+MVTec AD 2,walnuts,HiAD,task_005,archived_fit_timer,346,141721,1024,580489216,961.9480842869962,original
+MVTec AD 2,walnuts,HiAD,task_006,archived_fit_timer,346,141721,1024,580489216,958.682112614013,original
+MVTec AD 2,walnuts,HiAD,task_007,archived_fit_timer,346,141721,1024,580489216,965.5751039469906,original
+MVTec AD 2,walnuts,HiAD,task_008,archived_fit_timer,346,141721,1024,580489216,993.2358608640207,original
+MVTec AD 2,walnuts,HiAD,task_009,archived_fit_timer,346,141721,1024,580489216,970.29097554498,original
+MVTec AD 2,walnuts,HiAD,task_010,archived_fit_timer,346,141721,1024,580489216,979.4011436500004,original
+MVTec AD 2,walnuts,HiAD,task_011,archived_fit_timer,346,141721,1024,580489216,958.6268819920078,original
+MVTec AD 2,walnuts,HiAD,task_012,archived_fit_timer,346,141721,1024,580489216,963.9872072639992,original
+MVTec AD 2,walnuts,HiAD,task_013,archived_fit_timer,346,141721,1024,580489216,943.878161806002,original
+MVTec AD 2,walnuts,HiAD,task_014,archived_fit_timer,346,141721,1024,580489216,959.3774346020073,original
+MVTec AD 2,walnuts,HiAD,task_015,archived_fit_timer,346,141721,1024,580489216,984.0568937459902,original
+MVTec AD 2,walnuts,HiAD,task_016,archived_fit_timer,346,141721,1024,580489216,961.2115927280101,original
+MVTec AD 2,walnuts,HiAD,task_017,archived_fit_timer,346,141721,1024,580489216,998.596845616994,original
+MVTec AD 2,walnuts,HiAD,task_018,archived_fit_timer,346,141721,1024,580489216,962.6592092329811,original
+MVTec AD 2,walnuts,HiAD,task_019,archived_fit_timer,346,141721,1024,580489216,977.2122459819948,original
+MVTec AD 2,walnuts,HiAD,thumbnail,archived_fit_timer,346,318873,1024,1306103808,2245.510437522,original
+MVTec AD 2019,bottle,shared,shared,fresh_fit_timer,124,4096,384,6291456,14.847813480000696,exact
+MVTec AD 2019,bottle,HiAD,task_000,archived_fit_timer,124,50790,1024,208035840,76.52540751100003,original
+MVTec AD 2019,bottle,HiAD,task_001,archived_fit_timer,124,50790,1024,208035840,76.77355268600002,original
+MVTec AD 2019,bottle,HiAD,task_002,archived_fit_timer,124,50790,1024,208035840,75.44459840600007,original
+MVTec AD 2019,bottle,HiAD,task_003,archived_fit_timer,124,50790,1024,208035840,77.35285784099995,original
+MVTec AD 2019,bottle,HiAD,thumbnail,archived_fit_timer,124,114278,1024,468082688,262.7384439939999,original
+MVTec AD 2019,cable,shared,shared,fresh_fit_timer,133,4096,384,6291456,17.55971070800115,exact
+MVTec AD 2019,cable,HiAD,task_000,archived_fit_timer,133,54476,1024,223133696,88.074986868,original
+MVTec AD 2019,cable,HiAD,task_001,archived_fit_timer,133,54476,1024,223133696,89.26669498000001,original
+MVTec AD 2019,cable,HiAD,task_002,archived_fit_timer,133,54476,1024,223133696,89.01409371700015,original
+MVTec AD 2019,cable,HiAD,task_003,archived_fit_timer,133,54476,1024,223133696,89.60778905899997,original
+MVTec AD 2019,cable,HiAD,thumbnail,archived_fit_timer,133,122572,1024,502054912,301.06789773100013,original
+MVTec AD 2019,capsule,shared,shared,fresh_fit_timer,130,4096,384,6291456,17.06007308900007,exact
+MVTec AD 2019,capsule,HiAD,task_000,archived_fit_timer,130,53248,1024,218103808,85.99961916200027,original
+MVTec AD 2019,capsule,HiAD,task_001,archived_fit_timer,130,53248,1024,218103808,85.75979356000016,original
+MVTec AD 2019,capsule,HiAD,task_002,archived_fit_timer,130,53248,1024,218103808,85.56122682599971,original
+MVTec AD 2019,capsule,HiAD,task_003,archived_fit_timer,130,53248,1024,218103808,87.38990923000028,original
+MVTec AD 2019,capsule,HiAD,thumbnail,archived_fit_timer,130,119808,1024,490733568,288.5212354700002,original
+MVTec AD 2019,carpet,shared,shared,fresh_fit_timer,165,4096,384,6291456,21.251963271999557,exact
+MVTec AD 2019,carpet,HiAD,task_000,archived_fit_timer,165,67584,1024,276824064,123.91292684700011,original
+MVTec AD 2019,carpet,HiAD,task_001,archived_fit_timer,165,67584,1024,276824064,123.89187839599981,original
+MVTec AD 2019,carpet,HiAD,task_002,archived_fit_timer,165,67584,1024,276824064,124.51995678599997,original
+MVTec AD 2019,carpet,HiAD,task_003,archived_fit_timer,165,67584,1024,276824064,123.71565514399981,original
+MVTec AD 2019,carpet,HiAD,thumbnail,archived_fit_timer,165,152064,1024,622854144,442.87665444000004,original
+MVTec AD 2019,grid,shared,shared,fresh_fit_timer,157,4096,384,6291456,17.88084880599854,exact
+MVTec AD 2019,grid,HiAD,task_000,archived_fit_timer,157,64307,1024,263401472,109.76311657099996,original
+MVTec AD 2019,grid,HiAD,task_001,archived_fit_timer,157,64307,1024,263401472,110.70049521600004,original
+MVTec AD 2019,grid,HiAD,task_002,archived_fit_timer,157,64307,1024,263401472,112.1871867660002,original
+MVTec AD 2019,grid,HiAD,task_003,archived_fit_timer,157,64307,1024,263401472,111.8335346039994,original
+MVTec AD 2019,grid,HiAD,thumbnail,archived_fit_timer,157,144691,1024,592654336,402.7225663090003,original
+MVTec AD 2019,hazelnut,shared,shared,fresh_fit_timer,232,4096,384,6291456,28.798546558000453,exact
+MVTec AD 2019,hazelnut,HiAD,task_000,archived_fit_timer,232,95027,1024,389230592,217.154610994,original
+MVTec AD 2019,hazelnut,HiAD,task_001,archived_fit_timer,232,95027,1024,389230592,216.27640014700046,original
+MVTec AD 2019,hazelnut,HiAD,task_002,archived_fit_timer,232,95027,1024,389230592,218.4440176120006,original
+MVTec AD 2019,hazelnut,HiAD,task_003,archived_fit_timer,232,95027,1024,389230592,217.03035957800057,original
+MVTec AD 2019,hazelnut,HiAD,thumbnail,archived_fit_timer,232,213811,1024,875769856,828.5052233670003,original
+MVTec AD 2019,leather,shared,shared,fresh_fit_timer,144,4096,384,6291456,18.098386310999558,exact
+MVTec AD 2019,leather,HiAD,task_000,archived_fit_timer,144,58982,1024,241590272,98.75964181800009,original
+MVTec AD 2019,leather,HiAD,task_001,archived_fit_timer,144,58982,1024,241590272,100.11824545299987,original
+MVTec AD 2019,leather,HiAD,task_002,archived_fit_timer,144,58982,1024,241590272,99.73153449900019,original
+MVTec AD 2019,leather,HiAD,task_003,archived_fit_timer,144,58982,1024,241590272,100.5749018309998,original
+MVTec AD 2019,leather,HiAD,thumbnail,archived_fit_timer,144,132710,1024,543580160,345.68966798699967,original
+MVTec AD 2019,metal_nut,shared,shared,fresh_fit_timer,129,4096,384,6291456,14.222540243001276,exact
+MVTec AD 2019,metal_nut,HiAD,task_000,archived_fit_timer,129,52838,1024,216424448,82.41563906600004,original
+MVTec AD 2019,metal_nut,HiAD,task_001,archived_fit_timer,129,52838,1024,216424448,82.2632635279997,original
+MVTec AD 2019,metal_nut,HiAD,task_002,archived_fit_timer,129,52838,1024,216424448,82.99196339399987,original
+MVTec AD 2019,metal_nut,HiAD,task_003,archived_fit_timer,129,52838,1024,216424448,83.24357864299964,original
+MVTec AD 2019,metal_nut,HiAD,thumbnail,archived_fit_timer,129,118886,1024,486957056,283.5928636639992,original
+MVTec AD 2019,pill,shared,shared,fresh_fit_timer,158,4096,384,6291456,18.21031711700016,exact
+MVTec AD 2019,pill,HiAD,task_000,archived_fit_timer,158,64716,1024,265076736,115.43003009200038,original
+MVTec AD 2019,pill,HiAD,task_001,archived_fit_timer,158,64716,1024,265076736,114.27236476100006,original
+MVTec AD 2019,pill,HiAD,task_002,archived_fit_timer,158,64716,1024,265076736,114.15930467900034,original
+MVTec AD 2019,pill,HiAD,task_003,archived_fit_timer,158,64716,1024,265076736,114.55064252400007,original
+MVTec AD 2019,pill,HiAD,thumbnail,archived_fit_timer,158,145612,1024,596426752,409.26547845799905,original
+MVTec AD 2019,screw,shared,shared,fresh_fit_timer,189,4096,384,6291456,21.330948019998687,exact
+MVTec AD 2019,screw,HiAD,task_000,archived_fit_timer,189,77414,1024,317087744,149.4540613499994,original
+MVTec AD 2019,screw,HiAD,task_001,archived_fit_timer,189,77414,1024,317087744,148.86214902699976,original
+MVTec AD 2019,screw,HiAD,task_002,archived_fit_timer,189,77414,1024,317087744,150.0609673350009,original
+MVTec AD 2019,screw,HiAD,task_003,archived_fit_timer,189,77414,1024,317087744,150.8800893410007,original
+MVTec AD 2019,screw,HiAD,thumbnail,archived_fit_timer,189,174182,1024,713449472,569.0462102540005,original
+MVTec AD 2019,tile,shared,shared,fresh_fit_timer,135,4096,384,6291456,16.338285657999222,exact
+MVTec AD 2019,tile,HiAD,task_000,archived_fit_timer,135,55296,1024,226492416,90.89861733500038,original
+MVTec AD 2019,tile,HiAD,task_001,archived_fit_timer,135,55296,1024,226492416,90.8856863990004,original
+MVTec AD 2019,tile,HiAD,task_002,archived_fit_timer,135,55296,1024,226492416,90.82286238100096,original
+MVTec AD 2019,tile,HiAD,task_003,archived_fit_timer,135,55296,1024,226492416,90.07079819800128,original
+MVTec AD 2019,tile,HiAD,thumbnail,archived_fit_timer,135,124416,1024,509607936,310.0588562869998,original
+MVTec AD 2019,toothbrush,shared,shared,fresh_fit_timer,33,4096,384,6291456,6.006867367999803,exact
+MVTec AD 2019,toothbrush,HiAD,task_000,archived_fit_timer,33,13516,1024,55361536,14.793151335001312,original
+MVTec AD 2019,toothbrush,HiAD,task_001,archived_fit_timer,33,13516,1024,55361536,14.615473716999986,original
+MVTec AD 2019,toothbrush,HiAD,task_002,archived_fit_timer,33,13516,1024,55361536,16.09266772400042,original
+MVTec AD 2019,toothbrush,HiAD,task_003,archived_fit_timer,33,13516,1024,55361536,16.126471363000746,original
+MVTec AD 2019,toothbrush,HiAD,thumbnail,archived_fit_timer,33,30412,1024,124567552,30.077674409998508,original
+MVTec AD 2019,toothbrush,HiAD_repeat,task_000,fresh_fit_timer,33,13516,1024,55361536,15.63987373099917,exact
+MVTec AD 2019,toothbrush,HiAD_repeat,task_001,fresh_fit_timer,33,13516,1024,55361536,16.779697019001105,exact
+MVTec AD 2019,toothbrush,HiAD_repeat,task_002,fresh_fit_timer,33,13516,1024,55361536,14.910856446998878,exact
+MVTec AD 2019,toothbrush,HiAD_repeat,task_003,fresh_fit_timer,33,13516,1024,55361536,14.499690290998842,exact
+MVTec AD 2019,toothbrush,HiAD_repeat,thumbnail,fresh_fit_timer,33,30412,1024,124567552,32.849650583000766,exact
+MVTec AD 2019,transistor,shared,shared,fresh_fit_timer,126,4096,384,6291456,17.42679622200012,exact
+MVTec AD 2019,transistor,HiAD,task_000,archived_fit_timer,126,51609,1024,211390464,83.29899602399928,original
+MVTec AD 2019,transistor,HiAD,task_001,archived_fit_timer,126,51609,1024,211390464,82.28977138599839,original
+MVTec AD 2019,transistor,HiAD,task_002,archived_fit_timer,126,51609,1024,211390464,82.75380279599995,original
+MVTec AD 2019,transistor,HiAD,task_003,archived_fit_timer,126,51609,1024,211390464,82.60671131900017,original
+MVTec AD 2019,transistor,HiAD,thumbnail,archived_fit_timer,126,116121,1024,475631616,273.9997121100005,original
+MVTec AD 2019,wood,shared,shared,fresh_fit_timer,146,4096,384,6291456,18.943272427999545,exact
+MVTec AD 2019,wood,HiAD,task_000,archived_fit_timer,146,59801,1024,244944896,103.77649570300127,original
+MVTec AD 2019,wood,HiAD,task_001,archived_fit_timer,146,59801,1024,244944896,101.98620276399924,original
+MVTec AD 2019,wood,HiAD,task_002,archived_fit_timer,146,59801,1024,244944896,102.80464407399995,original
+MVTec AD 2019,wood,HiAD,task_003,archived_fit_timer,146,59801,1024,244944896,102.02177010199921,original
+MVTec AD 2019,wood,HiAD,thumbnail,archived_fit_timer,146,134553,1024,551129088,361.00832995699966,original
+MVTec AD 2019,zipper,shared,shared,fresh_fit_timer,141,4096,384,6291456,15.97413976900134,exact
+MVTec AD 2019,zipper,HiAD,task_000,archived_fit_timer,141,57753,1024,236556288,95.20063548300095,original
+MVTec AD 2019,zipper,HiAD,task_001,archived_fit_timer,141,57753,1024,236556288,94.14371360099904,original
+MVTec AD 2019,zipper,HiAD,task_002,archived_fit_timer,141,57753,1024,236556288,92.93327799799954,original
+MVTec AD 2019,zipper,HiAD,task_003,archived_fit_timer,141,57753,1024,236556288,93.79474158199992,original
+MVTec AD 2019,zipper,HiAD,thumbnail,archived_fit_timer,141,129945,1024,532254720,333.0028818369992,original
